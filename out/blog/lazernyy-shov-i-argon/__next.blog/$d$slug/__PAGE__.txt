@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1uwblrf3wy8z1.js"
+4:"/_next/static/chunks/0mktx7_nsiifd.js"
+5:"/_next/static/chunks/0l7_n9_os2s23.js"
+6:"/_next/static/chunks/3y-01kemt8z--.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+f:I[22016,["$3","$4","$5","$6"],""]
+13:"ViewportBoundary"
+14:I[97367,["$3","$4","$5","$6"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3","$4","$5","$6"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"container-page py-10 lg:py-14","children":[["$","nav",null,{"aria-label":"Хлебные крошки","className":"text-xs text-muted-foreground","children":[["$","$Lf",null,{"href":"/blog","className":"hover:text-foreground","children":"Журнал"}],["$","span",null,{"className":"px-2","aria-hidden":"true","children":"/"}],["$","span",null,{"children":"Сварка"}]]}],["$","p",null,{"className":"mt-6 text-xs tracking-[0.16em] text-copper uppercase","children":"Сварка"}],["$","h1",null,{"className":"mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-balance","children":"Лазерный шов и аргон: где какой уместен"}],["$","p",null,{"className":"mt-3 text-sm text-muted-foreground","children":["28 сентября 2026"," · ",6," мин чтения"]}],["$","p",null,{"className":"mt-6 max-w-2xl text-lg leading-8 text-muted-foreground","children":"Лазер не отменяет дугу. Он забирает тонкий видимый шов и возвращает дуге толстую разделку и грязную кромку."}],["$","div",null,{"className":"mt-8 max-w-2xl space-y-5 text-base leading-8","children":[["$","p","На нержавейке до 3 мм лазерный шов уже, зона нагрева меньше, зачистки почти нет, если стык собран без щели. Аргон на той же детали шире и дольше, зато прощает кривую подгонку, которую лазер подсветит прожогом.",{"children":"На нержавейке до 3 мм лазерный шов уже, зона нагрева меньше, зачистки почти нет, если стык собран без щели. Аргон на той же детали шире и дольше, зато прощает кривую подгонку, которую лазер подсветит прожогом."}],["$","p","Толстая сталь с разделкой, потолочные положения и ремонт чугуна остаются дуге. Тащить туда ручной лазер — способ получить красивый поверхностный шов без провара. Это хуже, чем честный аргон.",{"children":"Толстая сталь с разделкой, потолочные положения и ремонт чугуна остаются дуге. Тащить туда ручной лазер — способ получить красивый поверхностный шов без провара. Это хуже, чем честный аргон."}],["$","p","Проволока лазерной сварке всё равно нужна на зазоре. Разговор «вообще без присадки» заканчивается там, где сборка живая, а не лабораторная. Газ тоже остаётся: без него нержавейка чернеет, какой бы ни была мощность.",{"children":"Проволока лазерной сварке всё равно нужна на зазоре. Разговор «вообще без присадки» заканчивается там, где сборка живая, а не лабораторная. Газ тоже остаётся: без него нержавейка чернеет, какой бы ни была мощность."}],["$","p","Имеет смысл делить пост. Лазер забирает лицевые швы кожухов, кухонь и тонких рам. Аргон остаётся на силовых узлах. Оператор, которого учат сразу и тому и другому за час, не умеет ни того ни другого.",{"children":"Имеет смысл делить пост. Лазер забирает лицевые швы кожухов, кухонь и тонких рам. Аргон остаётся на силовых узлах. Оператор, которого учат сразу и тому и другому за час, не умеет ни того ни другого."}]]}],["$","aside",null,{"className":"mt-12 border-t border-border pt-8","children":[["$","h2",null,{"className":"text-lg font-semibold","children":"Дальше по теме"}],["$","ul",null,{"className":"mt-4 grid gap-3 sm:grid-cols-2","children":[["$","li","chpu-i-ruchnoy-stanok",{"children":["$","$Lf",null,{"href":"/blog/chpu-i-ruchnoy-stanok","className":"block rounded-2xl border border-border bg-card p-4 hover:border-copper","children":[["$","span",null,{"className":"text-xs text-copper","children":"Резка"}],["$","span",null,{"className":"mt-1 block font-medium","children":"Чем станок с ЧПУ отличается от ручного на небольшом участке"}]]}]}],"$L10"]}]]}]]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"lazernyy-shov-i-argon","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Лазерный шов и аргон: где какой уместен — Велтор"}],["$","meta","1",{"name":"description","content":"Лазер не отменяет дугу. Он забирает тонкий видимый шов и возвращает дуге толстую разделку и грязную кромку."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.0al-t68rj2usy.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$b"}},"a":"$@1a","u":"$@1b","b":"6CIoc-EEBIHoZQckM1Qyq"}
+1c:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+10:["$","li","moshchnost-volokna",{"children":["$","$Lf",null,{"href":"/blog/moshchnost-volokna","className":"block rounded-2xl border border-border bg-card p-4 hover:border-copper","children":[["$","span",null,{"className":"text-xs text-copper","children":"Металл"}],["$","span",null,{"className":"mt-1 block font-medium","children":"Как подобрать мощность волоконного источника под толщину стали"}]]}]}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+b:300
+1d:null
+b:C
+1a:0
+d:"$undefined"
+9:"$undefined"
+19:"$undefined"
+12:"$undefined"

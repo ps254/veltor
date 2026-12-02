@@ -1,0 +1,35 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1uwblrf3wy8z1.js"
+4:"/_next/static/chunks/0mktx7_nsiifd.js"
+5:"/_next/static/chunks/0l7_n9_os2s23.js"
+6:"/_next/static/chunks/3y-01kemt8z--.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+f:I[22016,["$3","$4","$5","$6"],""]
+15:"ViewportBoundary"
+16:I[97367,["$3","$4","$5","$6"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4","$5","$6"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"container-page py-10 lg:py-14","children":[["$","nav",null,{"aria-label":"Хлебные крошки","className":"text-xs text-muted-foreground","children":[["$","$Lf",null,{"href":"/blog","className":"hover:text-foreground","children":"Журнал"}],["$","span",null,{"className":"px-2","aria-hidden":"true","children":"/"}],["$","span",null,{"children":"Металл"}]]}],["$","p",null,{"className":"mt-6 text-xs tracking-[0.16em] text-copper uppercase","children":"Металл"}],["$","h1",null,{"className":"mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-balance","children":"Как подобрать мощность волоконного источника под толщину стали"}],["$","p",null,{"className":"mt-3 text-sm text-muted-foreground","children":["3 ноября 2026"," · ",7," мин чтения"]}],["$","p",null,{"className":"mt-6 max-w-2xl text-lg leading-8 text-muted-foreground","children":"Киловатты смотрят не по самому толстому листу в году, а по тому, что режется четыре дня из пяти."}],["$","div",null,{"className":"mt-8 max-w-2xl space-y-5 text-base leading-8","children":[["$","p","Источник на 12 кВт красиво режет 25 мм, но если такие листы бывают раз в месяц, вы каждый день платите за оптику, газ и электричество машины, которой тесно на шестёрке. Обратный промах тоже знакомый: 1,5 кВт на нержавейке 8 мм превращается в медленный прогрев и грат.",{"children":"Источник на 12 кВт красиво режет 25 мм, но если такие листы бывают раз в месяц, вы каждый день платите за оптику, газ и электричество машины, которой тесно на шестёрке. Обратный промах тоже знакомый: 1,5 кВт на нержавейке 8 мм превращается в медленный прогрев и грат."}],["$","p","Практическая вилка для конструкционной стали: до 6 мм обычно живут на 1,5–3 кВт, 8–16 мм просят 6 кВт, толще — уже отдельный разговор про кромку и газ, не только про киловатты. Нержавейка и алюминий на той же толщине требуют больше мощности и почти всегда азот.",{"children":"Практическая вилка для конструкционной стали: до 6 мм обычно живут на 1,5–3 кВт, 8–16 мм просят 6 кВт, толще — уже отдельный разговор про кромку и газ, не только про киловатты. Нержавейка и алюминий на той же толщине требуют больше мощности и почти всегда азот."}],["$","p","Смотрите не на таблицу «максимальный рез», а на скорость на вашей рабочей толщине. Максимум в брошюре — это ещё не смена. Если кромка после реза сразу идёт под сварку, режим другой, чем под покраску: об этом надо договориться на пусконаладке.",{"children":"Смотрите не на таблицу «максимальный рез», а на скорость на вашей рабочей толщине. Максимум в брошюре — это ещё не смена. Если кромка после реза сразу идёт под сварку, режим другой, чем под покраску: об этом надо договориться на пусконаладке."}],["$","p","Пришлите три толщины, которые дают 80% загрузки, и марку. Мы посчитаем источник от них. Редкий толстый лист честнее отдать на сторону, чем возить его мощностью весь год.",{"children":"Пришлите три толщины, которые дают 80% загрузки, и марку. Мы посчитаем источник от них. Редкий толстый лист честнее отдать на сторону, чем возить его мощностью весь год."}]]}],["$","aside",null,{"className":"mt-12 border-t border-border pt-8","children":[["$","h2",null,{"className":"text-lg font-semibold","children":"Дальше по теме"}],["$","ul",null,{"className":"mt-4 grid gap-3 sm:grid-cols-2","children":[["$","li","chpu-i-ruchnoy-stanok",{"children":["$","$Lf",null,{"href":"/blog/chpu-i-ruchnoy-stanok","className":"block rounded-2xl border border-border bg-card p-4 hover:border-copper","children":["$L10","$L11"]}]}],"$L12"]}]]}]]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"moshchnost-volokna","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Как подобрать мощность волоконного источника под толщину стали — Велтор"}],["$","meta","1",{"name":"description","content":"Киловатты смотрят не по самому толстому листу в году, а по тому, что режется четыре дня из пяти."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.0al-t68rj2usy.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$b"}},"a":"$@1c","u":"$@1d","b":"6CIoc-EEBIHoZQckM1Qyq"}
+1e:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+10:["$","span",null,{"className":"text-xs text-copper","children":"Резка"}]
+11:["$","span",null,{"className":"mt-1 block font-medium","children":"Чем станок с ЧПУ отличается от ручного на небольшом участке"}]
+12:["$","li","co2-ili-volokno",{"children":["$","$Lf",null,{"href":"/blog/co2-ili-volokno","className":"block rounded-2xl border border-border bg-card p-4 hover:border-copper","children":[["$","span",null,{"className":"text-xs text-copper","children":"Резка"}],["$","span",null,{"className":"mt-1 block font-medium","children":"CO2 или волокно: что ставить в одну мастерскую"}]]}]}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+b:300
+1f:null
+b:C
+1c:0
+d:"$undefined"
+9:"$undefined"
+1b:"$undefined"
+14:"$undefined"

@@ -1,0 +1,34 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1uwblrf3wy8z1.js"
+4:"/_next/static/chunks/0mktx7_nsiifd.js"
+5:"/_next/static/chunks/0l7_n9_os2s23.js"
+6:"/_next/static/chunks/3y-01kemt8z--.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+f:I[22016,["$3","$4","$5","$6"],""]
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5","$6"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5","$6"],"$16"]
+18:"$Sreact.suspense"
+19:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"container-page py-10 lg:py-14","children":[["$","nav",null,{"aria-label":"Хлебные крошки","className":"text-xs text-muted-foreground","children":[["$","$Lf",null,{"href":"/blog","className":"hover:text-foreground","children":"Журнал"}],["$","span",null,{"className":"px-2","aria-hidden":"true","children":"/"}],["$","span",null,{"children":"Фрезер"}]]}],["$","p",null,{"className":"mt-6 text-xs tracking-[0.16em] text-copper uppercase","children":"Фрезер"}],["$","h1",null,{"className":"mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-balance","children":"Оснастка фрезера: цанга, вакуум и жертвенный стол"}],["$","p",null,{"className":"mt-3 text-sm text-muted-foreground","children":["14 сентября 2026"," · ",7," мин чтения"]}],["$","p",null,{"className":"mt-6 max-w-2xl text-lg leading-8 text-muted-foreground","children":"Жёсткий портал не спасёт, если фреза сидит в убитой цанге, а лист держится на двух саморезах."}],["$","div",null,{"className":"mt-8 max-w-2xl space-y-5 text-base leading-8","children":[["$","p","Цанга — расходник, хотя выглядит вечной. Выработка даёт биение, биение даёт дробь на кромке и убивает фрезу раньше паспорта. Набор ER20, который приезжает со станком, через полгода интенсивной смены уже не «как новый».",{"children":"Цанга — расходник, хотя выглядит вечной. Выработка даёт биение, биение даёт дробь на кромке и убивает фрезу раньше паспорта. Набор ER20, который приезжает со станком, через полгода интенсивной смены уже не «как новый»."}],["$","p","Вакуум нужен, когда деталей много и контур нельзя прижимать сверху. На толстом массиве и на узкой длинной рейке вакуум проигрывает механике: нечего присосать. Зоны стола закрывают тем, что не занято, иначе насос тянет воздух мимо детали.",{"children":"Вакуум нужен, когда деталей много и контур нельзя прижимать сверху. На толстом массиве и на узкой длинной рейке вакуум проигрывает механике: нечего присосать. Зоны стола закрывают тем, что не занято, иначе насос тянет воздух мимо детали."}],["$","p","Жертвенный стол — это план, а не досадный расход. Фреза обязана выйти ниже детали, иначе на выходе будет скол. Подложка из МДФ дешевле испорченного фасада. Меняют её по плоскости, не когда уже видны канавы.",{"children":"Жертвенный стол — это план, а не досадный расход. Фреза обязана выйти ниже детали, иначе на выходе будет скол. Подложка из МДФ дешевле испорченного фасада. Меняют её по плоскости, не когда уже видны канавы."}],["$","p","Перед спором о «слабом шпинделе» проверьте вылет инструмента, чистоту цанги и как лежит лист. Половина жалоб на привод заканчивается в оснастке. Вторую половину мы уже смотрим по серийному номеру и часам наработки.",{"children":"Перед спором о «слабом шпинделе» проверьте вылет инструмента, чистоту цанги и как лежит лист. Половина жалоб на привод заканчивается в оснастке. Вторую половину мы уже смотрим по серийному номеру и часам наработки."}]]}],["$","aside",null,{"className":"mt-12 border-t border-border pt-8","children":[["$","h2",null,{"className":"text-lg font-semibold","children":"Дальше по теме"}],["$","ul",null,{"className":"mt-4 grid gap-3 sm:grid-cols-2","children":[["$","li","chpu-i-ruchnoy-stanok",{"children":["$","$Lf",null,{"href":"/blog/chpu-i-ruchnoy-stanok","className":"block rounded-2xl border border-border bg-card p-4 hover:border-copper","children":[["$","span",null,{"className":"text-xs text-copper","children":"Резка"}],"$L10"]}]}],"$L11"]}]]}]]}],null,"$L12"]}],"p":"$@13","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"osnastka-frezera","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Оснастка фрезера: цанга, вакуум и жертвенный стол — Велтор"}],["$","meta","1",{"name":"description","content":"Жёсткий портал не спасёт, если фреза сидит в убитой цанге, а лист держится на двух саморезах."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.0al-t68rj2usy.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$b"}},"a":"$@1b","u":"$@1c","b":"6CIoc-EEBIHoZQckM1Qyq"}
+1d:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+10:["$","span",null,{"className":"mt-1 block font-medium","children":"Чем станок с ЧПУ отличается от ручного на небольшом участке"}]
+11:["$","li","moshchnost-volokna",{"children":["$","$Lf",null,{"href":"/blog/moshchnost-volokna","className":"block rounded-2xl border border-border bg-card p-4 hover:border-copper","children":[["$","span",null,{"className":"text-xs text-copper","children":"Металл"}],["$","span",null,{"className":"mt-1 block font-medium","children":"Как подобрать мощность волоконного источника под толщину стали"}]]}]}]
+12:["$","$L1d",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+1c:true
+b:300
+1e:null
+b:C
+1b:0
+d:"$undefined"
+9:"$undefined"
+1a:"$undefined"
+13:"$undefined"

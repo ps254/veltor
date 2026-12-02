@@ -1,0 +1,32 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1uwblrf3wy8z1.js"
+4:"/_next/static/chunks/0mktx7_nsiifd.js"
+5:"/_next/static/chunks/0l7_n9_os2s23.js"
+6:"/_next/static/chunks/3y-01kemt8z--.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+d:I[22016,["$3","$4","$5","$6"],""]
+11:"ViewportBoundary"
+12:I[97367,["$3","$4","$5","$6"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3","$4","$5","$6"],"$13"]
+15:"$Sreact.suspense"
+16:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"border-b border-white/10 bg-night text-[#f6f1ea]","children":["$","div",null,{"className":"container-page py-12 lg:py-16","children":[["$","nav",null,{"aria-label":"Хлебные крошки","className":"mb-4 text-xs text-[#f6f1ea]/60","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-2","children":[["$","li",null,{"children":["$","$Ld",null,{"href":"/","className":"hover:text-white","children":"Главная"}]}],[["$","li","/contacts",{"className":"flex items-center gap-2","children":[["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Ld",null,{"href":"/contacts","className":"hover:text-white","children":"Контакты"}]]}]]]}]}],["$","p",null,{"className":"text-xs tracking-[0.16em] text-[#d4652d] uppercase","children":"Контакты"}],["$","h1",null,{"className":"mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl","children":"Калуга, производство. Новосибирск, склад."}],["$","p",null,{"className":"mt-4 max-w-2xl text-sm leading-7 text-[#f6f1ea]/75","children":"пн–пт 9:00–18:00, сб 10:00–14:00, время московское. В воскресенье цех и офис закрыты."}]]}]}],["$","div",null,{"className":"container-page grid gap-8 py-12 lg:grid-cols-2","children":[["$","div",null,{"children":[["$","a",null,{"href":"tel:+74842123456","className":"text-3xl font-semibold tracking-tight","children":"+7 (4842) 12-34-56"}],["$","p",null,{"className":"mt-2 text-sm text-muted-foreground","children":["$","a",null,{"href":"mailto:zakaz@veltor.example","className":"underline underline-offset-4","children":"zakaz@veltor.example"}]}],["$","dl",null,{"className":"mt-8 space-y-4 text-sm","children":[["$","div",null,{"children":[["$","dt",null,{"className":"text-xs tracking-[0.14em] text-muted-foreground uppercase","children":"Производство"}],["$","dd",null,{"className":"mt-1","children":"Калуга, Индустриальный проезд, 7, корпус 2"}],["$","dd",null,{"className":"text-muted-foreground","children":"Ориентир — проходная корпуса 2, въезд с Индустриального проезда."}]]}],["$","div",null,{"children":[["$","dt",null,{"className":"text-xs tracking-[0.14em] text-muted-foreground uppercase","children":"Склад"}],["$","dd",null,{"className":"mt-1","children":"Новосибирск, Северный проезд, 14"}]]}]]}],["$","div",null,{"className":"mt-8 grid gap-3 sm:grid-cols-2","children":[["$","article","Продажи",{"className":"rounded-2xl border border-border bg-card p-4","children":[["$","h2",null,{"className":"font-semibold","children":"Продажи"}],["$","p",null,{"className":"text-xs text-copper","children":"доб. 1"}],["$","p",null,{"className":"mt-2 text-sm text-muted-foreground","children":"Подбор поля, мощности и комплектации."}]]}],["$","article","Сервис",{"className":"rounded-2xl border border-border bg-card p-4","children":[["$","h2",null,{"className":"font-semibold","children":"Сервис"}],["$","p",null,{"className":"text-xs text-copper","children":"доб. 2"}],["$","p",null,{"className":"mt-2 text-sm text-muted-foreground","children":"Серийный номер, выезд, гарантия."}]]}],["$","article","Запчасти",{"className":"rounded-2xl border border-border bg-card p-4","children":[["$","h2",null,{"className":"font-semibold","children":"Запчасти"}],["$","p",null,{"className":"text-xs text-copper","children":"доб. 3"}],["$","p",null,{"className":"mt-2 text-sm text-muted-foreground","children":"Трубки, сопла, линзы, цанги со склада."}]]}],["$","article","Обучение",{"className":"rounded-2xl border border-border bg-card p-4","children":[["$","h2",null,{"className":"font-semibold","children":"Обучение"}],["$","p",null,{"className":"text-xs text-copper","children":"доб. 4"}],["$","p",null,{"className":"mt-2 text-sm text-muted-foreground","children":"День оператора и аттестация инженеров."}]]}]]}]]}],["$","div",null,{"className":"rounded-3xl border border-border bg-card p-6","children":[["$","h2",null,{"className":"text-xl font-semibold","children":"Написать в отдел"}],["$","p",null,{"className":"mt-2 mb-5 text-sm text-muted-foreground","children":"Если знаете модель или серийный номер, добавьте их в комментарий — так быстрее попадёте к нужному инженеру."}],"$Le"]}]]}]],null,"$Lf"]}],"p":"$@10","v":null,"s":"$b"}}]]
+1:[["children",{"s":"contacts","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Контакты — Велтор"}],["$","meta","1",{"name":"description","content":"Отдел продаж и сервис Велтор в Калуге, склад в Новосибирске."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.0al-t68rj2usy.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$b"}},"a":"$@18","u":"$@19","b":"6CIoc-EEBIHoZQckM1Qyq"}
+1a:I[72835,["$3","$4","$5","$6"],"InquiryForm"]
+1b:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+e:["$","$L1a",null,{}]
+f:["$","$L1b",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
+19:true
+b:300
+1c:null
+b:C
+18:0
+9:"$undefined"
+17:"$undefined"
+10:"$undefined"

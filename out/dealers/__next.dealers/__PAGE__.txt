@@ -1,0 +1,32 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1uwblrf3wy8z1.js"
+4:"/_next/static/chunks/0mktx7_nsiifd.js"
+5:"/_next/static/chunks/0l7_n9_os2s23.js"
+6:"/_next/static/chunks/3y-01kemt8z--.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+d:I[22016,["$3","$4","$5","$6"],""]
+11:"ViewportBoundary"
+12:I[97367,["$3","$4","$5","$6"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3","$4","$5","$6"],"$13"]
+15:"$Sreact.suspense"
+16:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"border-b border-white/10 bg-night text-[#f6f1ea]","children":["$","div",null,{"className":"container-page py-12 lg:py-16","children":[["$","nav",null,{"aria-label":"Хлебные крошки","className":"mb-4 text-xs text-[#f6f1ea]/60","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-2","children":[["$","li",null,{"children":["$","$Ld",null,{"href":"/","className":"hover:text-white","children":"Главная"}]}],[["$","li","/dealers",{"className":"flex items-center gap-2","children":[["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Ld",null,{"href":"/dealers","className":"hover:text-white","children":"Дилерам"}]]}]]]}]}],["$","p",null,{"className":"text-xs tracking-[0.16em] text-[#d4652d] uppercase","children":"Дилерам"}],["$","h1",null,{"className":"mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl","children":"Дилерство Велтор"}],["$","p",null,{"className":"mt-4 max-w-2xl text-sm leading-7 text-[#f6f1ea]/75","children":"Мы не ищем витрину с логотипом. Нужен сервис, который отвечает за станок после того, как счёт оплачен."}]]}]}],["$","div",null,{"className":"container-page grid gap-10 py-12 lg:grid-cols-2","children":[["$","div",null,{"children":[["$","h2",null,{"className":"text-2xl font-semibold tracking-tight","children":"Что нужно до первой отгрузки"}],["$","ol",null,{"className":"mt-5 space-y-4","children":[["$","li","Демонстрационный зал хотя бы с одной работающей моделью, на которой можно порезать образец клиента.",{"className":"flex gap-3 text-sm leading-6","children":[["$","span",null,{"className":"font-heading text-xs text-copper","children":"01"}],["$","span",null,{"children":"Демонстрационный зал хотя бы с одной работающей моделью, на которой можно порезать образец клиента."}]]}],["$","li","Два сервисных инженера. Аттестация в Калуге раз в год, на действующих станках, не по презентации.",{"className":"flex gap-3 text-sm leading-6","children":[["$","span",null,{"className":"font-heading text-xs text-copper","children":"02"}],["$","span",null,{"children":"Два сервисных инженера. Аттестация в Калуге раз в год, на действующих станках, не по презентации."}]]}],["$","li","Склад расходников примерно на месяц среднего спроса округа: сопла, линзы, цанги, защитные стёкла.",{"className":"flex gap-3 text-sm leading-6","children":[["$","span",null,{"className":"font-heading text-xs text-copper","children":"03"}],["$","span",null,{"children":"Склад расходников примерно на месяц среднего спроса округа: сопла, линзы, цанги, защитные стёкла."}]]}],["$","li","Ответ покупателю в тот же рабочий день. Выезд по гарантии в своём округе — не дольше пяти дней.",{"className":"flex gap-3 text-sm leading-6","children":[["$","span",null,{"className":"font-heading text-xs text-copper","children":"04"}],["$","span",null,{"children":"Ответ покупателю в тот же рабочий день. Выезд по гарантии в своём округе — не дольше пяти дней."}]]}],["$","li","Квартальный отчёт: рекламации, повторные выезды, оценки после запуска. Две страницы, не альбом.",{"className":"flex gap-3 text-sm leading-6","children":[["$","span",null,{"className":"font-heading text-xs text-copper","children":"05"}],["$","span",null,{"children":"Квартальный отчёт: рекламации, повторные выезды, оценки после запуска. Две страницы, не альбом."}]]}]]}],["$","div",null,{"className":"mt-8 rounded-2xl bg-sand p-5 text-sm leading-7","children":"Если сроки сервиса срываются два квартала подряд, новые отгрузки встают, пока склад не пополнен и просроченные выезды не закрыты. Это правило одинаковое для всех, включая тех, кто пришёл раньше."}]]}],["$","div",null,{"className":"rounded-3xl border border-border bg-card p-6","children":[["$","h2",null,{"className":"text-xl font-semibold","children":"Заявка на дилерство"}],["$","p",null,{"className":"mt-2 mb-5 text-sm text-muted-foreground","children":"Напишите город, сколько инженеров в штате и есть ли помещение под демозал."}],"$Le"]}]]}]],null,"$Lf"]}],"p":"$@10","v":null,"s":"$b"}}]]
+1:[["children",{"s":"dealers","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Дилерам — Велтор"}],["$","meta","1",{"name":"description","content":"Условия дилерства Велтор: демозал, аттестация инженеров и склад расходников."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.0al-t68rj2usy.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$b"}},"a":"$@18","u":"$@19","b":"6CIoc-EEBIHoZQckM1Qyq"}
+1a:I[72835,["$3","$4","$5","$6"],"InquiryForm"]
+1b:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+e:["$","$L1a",null,{"intent":"Дилерство"}]
+f:["$","$L1b",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
+19:true
+b:300
+1c:null
+b:C
+18:0
+9:"$undefined"
+17:"$undefined"
+10:"$undefined"

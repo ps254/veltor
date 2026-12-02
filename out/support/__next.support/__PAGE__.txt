@@ -1,0 +1,31 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1uwblrf3wy8z1.js"
+4:"/_next/static/chunks/0mktx7_nsiifd.js"
+5:"/_next/static/chunks/0l7_n9_os2s23.js"
+6:"/_next/static/chunks/3y-01kemt8z--.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+d:"/_next/static/chunks/3m8hpdqh0we_3.js"
+e:I[22016,["$3","$4","$5","$6","$d"],""]
+f:"$Sreact.suspense"
+10:I[44715,["$3","$4","$5","$6","$d"],"SupportLookup"]
+11:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5","$6"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5","$6"],"$16"]
+18:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"border-b border-white/10 bg-night text-[#f6f1ea]","children":["$","div",null,{"className":"container-page py-12 lg:py-16","children":[["$","nav",null,{"aria-label":"Хлебные крошки","className":"mb-4 text-xs text-[#f6f1ea]/60","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-2","children":[["$","li",null,{"children":["$","$Le",null,{"href":"/","className":"hover:text-white","children":"Главная"}]}],[["$","li","/support",{"className":"flex items-center gap-2","children":[["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Le",null,{"href":"/support","className":"hover:text-white","children":"Поддержка"}]]}]]]}]}],["$","p",null,{"className":"text-xs tracking-[0.16em] text-[#d4652d] uppercase","children":"Поддержка"}],["$","h1",null,{"className":"mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl","children":"Карточка станка открывается по номеру с шильдика"}],["$","p",null,{"className":"mt-4 max-w-2xl text-sm leading-7 text-[#f6f1ea]/75","children":"Гарантия, постгарантия и второй владелец проходят через одну очередь. Номер не сгорает вместе с талоном."}]]}]}],["$","div",null,{"className":"container-page py-12","children":[["$","$f",null,{"fallback":["$","div",null,{"className":"h-40 animate-pulse rounded-2xl bg-sand"}],"children":["$","$L10",null,{}]}],["$","div",null,{"className":"mt-10 grid gap-4 md:grid-cols-3","children":[["$","article","support",{"className":"rounded-2xl border border-border bg-card p-5","children":[["$","h2",null,{"className":"text-lg font-semibold","children":"Служба поддержки"}],["$","p",null,{"className":"mt-2 text-sm leading-6 text-muted-foreground","children":"Серийный номер на шильдике открывает карточку станка: что стоит, когда уехал с площадки, какая оптика и какой источник. По ней отвечаем и первому владельцу, и тому, кто купил машину с рук."}]]}],["$","article","launch",{"className":"rounded-2xl border border-border bg-card p-5","children":[["$","h2",null,{"className":"text-lg font-semibold","children":"Запуск"}],["$","p",null,{"className":"mt-2 text-sm leading-6 text-muted-foreground","children":"Шеф-монтаж — это не включить рубильник. Юстируем оптику или голову, режем ваш материал, записываем режимы и подписываем акт, только когда оператор повторил рез сам."}]]}],["$","article","training",{"className":"rounded-2xl border border-border bg-card p-5","children":[["$","h2",null,{"className":"text-lg font-semibold","children":"Обучение"}],["$","p",null,{"className":"mt-2 text-sm leading-6 text-muted-foreground","children":"Один рабочий день на оператора у станка. Отдельно — технолог, если резы готовит не тот, кто стоит у пульта. Лайфхаки без контекста не выдаём: показываем на вашей толщине."}]]}]]}]]}]],[["$","script","script-0",{"src":"/_next/static/chunks/3m8hpdqh0we_3.js","async":true}]],["$","$L11",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$b"}}]]
+1:[["children",{"s":"support","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Поддержка — Велтор"}],["$","meta","1",{"name":"description","content":"Сервис Велтор по серийному номеру: гарантия, запуск и обучение оператора."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.0al-t68rj2usy.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$b"}},"a":"$@1a","u":"$@1b","b":"6CIoc-EEBIHoZQckM1Qyq"}
+12:null
+1b:true
+b:300
+b:C
+1a:0
+9:"$undefined"
+19:"$undefined"
+13:"$undefined"

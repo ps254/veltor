@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1uwblrf3wy8z1.js"
+4:"/_next/static/chunks/0mktx7_nsiifd.js"
+5:"/_next/static/chunks/0l7_n9_os2s23.js"
+6:"/_next/static/chunks/3y-01kemt8z--.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+f:I[22016,["$3","$4","$5","$6"],""]
+13:"ViewportBoundary"
+14:I[97367,["$3","$4","$5","$6"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3","$4","$5","$6"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"container-page py-10 lg:py-14","children":[["$","nav",null,{"aria-label":"Хлебные крошки","className":"text-xs text-muted-foreground","children":[["$","$Lf",null,{"href":"/blog","className":"hover:text-foreground","children":"Журнал"}],["$","span",null,{"className":"px-2","aria-hidden":"true","children":"/"}],["$","span",null,{"children":"Металл"}]]}],["$","p",null,{"className":"mt-6 text-xs tracking-[0.16em] text-copper uppercase","children":"Металл"}],["$","h1",null,{"className":"mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-balance","children":"Лазерная очистка: ржавчина, краска, окалина"}],["$","p",null,{"className":"mt-3 text-sm text-muted-foreground","children":["2 сентября 2026"," · ",6," мин чтения"]}],["$","p",null,{"className":"mt-6 max-w-2xl text-lg leading-8 text-muted-foreground","children":"Луч не шкурит металл в размер. Он снимает то, что хуже связано с поверхностью, и это надо учитывать до покупки киловатт."}],["$","div",null,{"className":"mt-8 max-w-2xl space-y-5 text-base leading-8","children":[["$","p","Ржавчина и тонкий грунт уходят быстро. Краска в три слоя и окалина после газовой резки требуют мощности и терпения: скорость проводки падает, и 1,5 кВт внезапно перестают быть «достаточными для всего».",{"children":"Ржавчина и тонкий грунт уходят быстро. Краска в три слоя и окалина после газовой резки требуют мощности и терпения: скорость проводки падает, и 1,5 кВт внезапно перестают быть «достаточными для всего»."}],["$","p","Абразив меняет размер и забивает резьбу. Лазер размер почти не трогает, если не задерживать луч на тонкой стенке. На швеллере запас большой. На листе 1 мм тот же режим, что хорош для рамы, оставляет волну.",{"children":"Абразив меняет размер и забивает резьбу. Лазер размер почти не трогает, если не задерживать луч на тонкой стенке. На швеллере запас большой. На листе 1 мм тот же режим, что хорош для рамы, оставляет волну."}],["$","p","Пресс-формы и оснастка — удачная работа для очистки: геометрия дорогая, абразив там особенно некстати. Но полированную форму сначала чистят на образце-свидетеле. Мощность «как на ржавой балке» оставляет след, который потом виден на изделии.",{"children":"Пресс-формы и оснастка — удачная работа для очистки: геометрия дорогая, абразив там особенно некстати. Но полированную форму сначала чистят на образце-свидетеле. Мощность «как на ржавой балке» оставляет след, который потом виден на изделии."}],["$","p","Вытяжка обязательна. То, что луч снял, никуда не девается: это дым и пыль покрытия, иногда с пигментом, который не хочется дышать. Пост без отсоса — это не экономия, а перенос грязи в лёгкие.",{"children":"Вытяжка обязательна. То, что луч снял, никуда не девается: это дым и пыль покрытия, иногда с пигментом, который не хочется дышать. Пост без отсоса — это не экономия, а перенос грязи в лёгкие."}]]}],["$","aside",null,{"className":"mt-12 border-t border-border pt-8","children":[["$","h2",null,{"className":"text-lg font-semibold","children":"Дальше по теме"}],["$","ul",null,{"className":"mt-4 grid gap-3 sm:grid-cols-2","children":[["$","li","chpu-i-ruchnoy-stanok",{"children":["$","$Lf",null,{"href":"/blog/chpu-i-ruchnoy-stanok","className":"block rounded-2xl border border-border bg-card p-4 hover:border-copper","children":[["$","span",null,{"className":"text-xs text-copper","children":"Резка"}],["$","span",null,{"className":"mt-1 block font-medium","children":"Чем станок с ЧПУ отличается от ручного на небольшом участке"}]]}]}],"$L10"]}]]}]]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"lazernaya-ochistka","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Лазерная очистка: ржавчина, краска, окалина — Велтор"}],["$","meta","1",{"name":"description","content":"Луч не шкурит металл в размер. Он снимает то, что хуже связано с поверхностью, и это надо учитывать до покупки киловатт."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.0al-t68rj2usy.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$b"}},"a":"$@1a","u":"$@1b","b":"6CIoc-EEBIHoZQckM1Qyq"}
+1c:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+10:["$","li","moshchnost-volokna",{"children":["$","$Lf",null,{"href":"/blog/moshchnost-volokna","className":"block rounded-2xl border border-border bg-card p-4 hover:border-copper","children":[["$","span",null,{"className":"text-xs text-copper","children":"Металл"}],["$","span",null,{"className":"mt-1 block font-medium","children":"Как подобрать мощность волоконного источника под толщину стали"}]]}]}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+b:300
+1d:null
+b:C
+1a:0
+d:"$undefined"
+9:"$undefined"
+19:"$undefined"
+12:"$undefined"

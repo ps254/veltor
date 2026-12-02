@@ -1,0 +1,31 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1uwblrf3wy8z1.js"
+4:"/_next/static/chunks/0mktx7_nsiifd.js"
+5:"/_next/static/chunks/0l7_n9_os2s23.js"
+6:"/_next/static/chunks/3y-01kemt8z--.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+d:"/_next/static/chunks/1bc98vy3u94ss.js"
+e:I[22016,["$3","$4","$5","$6","$d"],""]
+f:I[68385,["$3","$4","$5","$6","$d"],"CatalogBrowser"]
+10:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5","$6"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5","$6"],"$16"]
+18:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"border-b border-white/10 bg-night text-[#f6f1ea]","children":["$","div",null,{"className":"container-page py-12 lg:py-16","children":[["$","nav",null,{"aria-label":"Хлебные крошки","className":"mb-4 text-xs text-[#f6f1ea]/60","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-2","children":[["$","li",null,{"children":["$","$Le",null,{"href":"/","className":"hover:text-white","children":"Главная"}]}],[["$","li","/catalog",{"className":"flex items-center gap-2","children":[["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Le",null,{"href":"/catalog","className":"hover:text-white","children":"Каталог"}]]}]]]}]}],["$","p",null,{"className":"text-xs tracking-[0.16em] text-[#d4652d] uppercase","children":"Каталог"}],["$","h1",null,{"className":"mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl","children":"Оборудование Велтор"}],["$","p",null,{"className":"mt-4 max-w-2xl text-sm leading-7 text-[#f6f1ea]/75","children":"Семь линеек: от настольного CO2 до трубореза на 12 метров. Цена «от» — базовая комплектация без опций, которые вашему цеху не нужны."}]]}]}],["$","div",null,{"className":"container-page py-10","children":["$","$Lf",null,{}]}]],[["$","script","script-0",{"src":"/_next/static/chunks/1bc98vy3u94ss.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$b"}}]]
+1:[["children",{"s":"catalog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Каталог станков — Велтор"}],["$","meta","1",{"name":"description","content":"Лазерные, фрезерные и металлорежущие станки Велтор: поля, мощности и цены от."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.0al-t68rj2usy.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$b"}},"a":"$@1a","u":"$@1b","b":"6CIoc-EEBIHoZQckM1Qyq"}
+12:null
+1b:true
+b:300
+b:C
+1a:0
+9:"$undefined"
+19:"$undefined"
+13:"$undefined"

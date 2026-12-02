@@ -1,0 +1,34 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1uwblrf3wy8z1.js"
+4:"/_next/static/chunks/0mktx7_nsiifd.js"
+5:"/_next/static/chunks/0l7_n9_os2s23.js"
+6:"/_next/static/chunks/3y-01kemt8z--.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+f:I[22016,["$3","$4","$5","$6"],""]
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5","$6"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5","$6"],"$16"]
+18:"$Sreact.suspense"
+19:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"container-page py-10 lg:py-14","children":[["$","nav",null,{"aria-label":"Хлебные крошки","className":"text-xs text-muted-foreground","children":[["$","$Lf",null,{"href":"/blog","className":"hover:text-foreground","children":"Журнал"}],["$","span",null,{"className":"px-2","aria-hidden":"true","children":"/"}],["$","span",null,{"children":"Сервис"}]]}],["$","p",null,{"className":"mt-6 text-xs tracking-[0.16em] text-copper uppercase","children":"Сервис"}],["$","h1",null,{"className":"mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-balance","children":"Как читать шильдик и не перепутать серию станка"}],["$","p",null,{"className":"mt-3 text-sm text-muted-foreground","children":["7 августа 2026"," · ",4," мин чтения"]}],["$","p",null,{"className":"mt-6 max-w-2xl text-lg leading-8 text-muted-foreground","children":"Похожие кабины прячут разные источники. Серийный номер короче любого спора в переписке."}],["$","div",null,{"className":"mt-8 max-w-2xl space-y-5 text-base leading-8","children":[["$","p","На шильдике Велтор три полезные строки: модель, год сборки и серийный номер вида VL-25112. Модель говорит о поле и поколении рамы. Номер говорит, какой именно источник и какая голова уехали в этот цех.",{"children":"На шильдике Велтор три полезные строки: модель, год сборки и серийный номер вида VL-25112. Модель говорит о поле и поколении рамы. Номер говорит, какой именно источник и какая голова уехали в этот цех."}],["$","p","Одинаковые корпуса бывают с разными трубками и разными столами. Просить «линзу как в прошлый раз» без номера — способ получить фокус, который почти подошёл. Почти подошёл — это грязный рез и претензия к станку.",{"children":"Одинаковые корпуса бывают с разными трубками и разными столами. Просить «линзу как в прошлый раз» без номера — способ получить фокус, который почти подошёл. Почти подошёл — это грязный рез и претензия к станку."}],["$","p","Номер живёт и после продажи. Второй владелец называет его и получает ту же карточку: состав, дата отгрузки, что меняли. Гарантия при этом может уже закончиться — карточка всё равно открывается.",{"children":"Номер живёт и после продажи. Второй владелец называет его и получает ту же карточку: состав, дата отгрузки, что меняли. Гарантия при этом может уже закончиться — карточка всё равно открывается."}],["$","p","Если табличка закрашена или снята, ищите дубль на раме у электрошкафа. Не нашли — снимите общий план станка и крупно узел головы. Мы сопоставим серию по ним, это дольше, но не вслепую.",{"children":"Если табличка закрашена или снята, ищите дубль на раме у электрошкафа. Не нашли — снимите общий план станка и крупно узел головы. Мы сопоставим серию по ним, это дольше, но не вслепую."}]]}],["$","aside",null,{"className":"mt-12 border-t border-border pt-8","children":[["$","h2",null,{"className":"text-lg font-semibold","children":"Дальше по теме"}],["$","ul",null,{"className":"mt-4 grid gap-3 sm:grid-cols-2","children":[["$","li","chpu-i-ruchnoy-stanok",{"children":["$","$Lf",null,{"href":"/blog/chpu-i-ruchnoy-stanok","className":"block rounded-2xl border border-border bg-card p-4 hover:border-copper","children":[["$","span",null,{"className":"text-xs text-copper","children":"Резка"}],["$","span",null,{"className":"mt-1 block font-medium","children":"Чем станок с ЧПУ отличается от ручного на небольшом участке"}]]}]}],["$","li","moshchnost-volokna",{"children":["$","$Lf",null,{"href":"/blog/moshchnost-volokna","className":"block rounded-2xl border border-border bg-card p-4 hover:border-copper","children":["$L10","$L11"]}]}]]}]]}]]}],null,"$L12"]}],"p":"$@13","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"shildik-i-seriya","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Как читать шильдик и не перепутать серию станка — Велтор"}],["$","meta","1",{"name":"description","content":"Похожие кабины прячут разные источники. Серийный номер короче любого спора в переписке."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.0al-t68rj2usy.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$b"}},"a":"$@1b","u":"$@1c","b":"6CIoc-EEBIHoZQckM1Qyq"}
+1d:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+10:["$","span",null,{"className":"text-xs text-copper","children":"Металл"}]
+11:["$","span",null,{"className":"mt-1 block font-medium","children":"Как подобрать мощность волоконного источника под толщину стали"}]
+12:["$","$L1d",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+1c:true
+b:300
+1e:null
+b:C
+1b:0
+d:"$undefined"
+9:"$undefined"
+1a:"$undefined"
+13:"$undefined"
